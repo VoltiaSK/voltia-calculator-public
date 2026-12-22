@@ -1,0 +1,65 @@
+{
+ "title": "Electric or diesel: what does a van really cost?",
+ "desc": "A visitor picks vans and sets how they are used. The page adds up all costs and shows both side by side.",
+ "columns": [
+  "Visitor",
+  "Calculator",
+  "Result"
+ ],
+ "nodes": [
+  {
+   "id": "v",
+   "label": "Pick vans",
+   "sub": "electric and diesel",
+   "col": 0,
+   "row": 0,
+   "kind": "human"
+  },
+  {
+   "id": "p",
+   "label": "Set the use",
+   "sub": "distance, prices",
+   "col": 0,
+   "row": 1,
+   "kind": "human"
+  },
+  {
+   "id": "c",
+   "label": "Add up all costs",
+   "sub": "in the browser",
+   "col": 1,
+   "row": 0,
+   "kind": "self"
+  },
+  {
+   "id": "r",
+   "label": "Comparison",
+   "sub": "side by side",
+   "col": 2,
+   "row": 0,
+   "kind": "ext"
+  }
+ ],
+ "edges": [
+  {
+   "from": "v",
+   "to": "c",
+   "step": 1
+  },
+  {
+   "from": "p",
+   "to": "c",
+   "step": 2
+  },
+  {
+   "from": "c",
+   "to": "r",
+   "step": 3
+  }
+ ],
+ "steps": [
+  "A visitor picks an electric and a diesel van",
+  "They set how the van will be used",
+  "The page compares the total cost of both"
+ ]
+}
